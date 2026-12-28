@@ -35,4 +35,3 @@ This project does not yet include secure login, a cloud database, shared workspa
 - `index.html`: app shell and page containers
 - `styles.css`: layout, components, themes and responsive styling
 - `app.js`: app state, LocalStorage, page rendering, events and CRUD operations
-- 
